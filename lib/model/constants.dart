@@ -1,0 +1,96 @@
+import 'package:flutter3_g3/model/employee.dart';
+
+final List<Employee> employees = [
+  Employee(
+    name: 'Alice Johnson',
+    position: 'Software Engineer',
+    salary: 85000.0,
+    department: 'Development',
+    email: 'alice.johnson@example.com',
+    phoneNumber: '555-1234',
+    image: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg',
+    address: '123 Main St, Springfield',
+  ),
+  Employee(
+    name: 'Eva Green',
+    position: 'HR Specialist',
+    salary: 68000.0,
+    department: 'Human Resources',
+    address: '654 Cedar Ave, Springfield',
+  ),
+  Employee(
+    name: 'Bob Smith',
+    position: 'Product Manager',
+    salary: 95000.0,
+    department: 'Product',
+    email: 'bob.smith@example.com',
+    image: 'https://images.pexels.com/photos/1704488/pexels-photo-1704488.jpeg',
+    address: '456 Oak Ave, Springfield',
+  ),
+  Employee(
+    name: 'Carol White',
+    position: 'UX Designer',
+    salary: 78000.0,
+    department: 'Design',
+    phoneNumber: '555-8765',
+    image: 'https://images.pexels.com/photos/5709864/pexels-photo-5709864.jpeg',
+    address: '789 Pine Rd, Springfield',
+  ),
+
+  Employee(
+    name: 'David Brown',
+    position: 'QA Engineer',
+    salary: 72000.0,
+    department: 'Quality Assurance',
+    email: 'david.brown@example.com',
+    phoneNumber: '555-4321',
+    address: '321 Maple St, Springfield',
+  ),
+
+  Employee(
+    name: 'Frank Black',
+    position: 'DevOps Engineer',
+    salary: 90000.0,
+    department: 'Operations',
+    email: 'frank.black@example.com',
+    address: '987 Birch Rd, Springfield',
+  ),
+  Employee(
+    name: 'Henry Adams',
+    position: 'Marketing Lead',
+    salary: 82000.0,
+    department: 'Marketing',
+    email: 'henry.adams@example.com',
+    phoneNumber: '555-8642',
+    image:
+        'https://images.pexels.com/photos/30767572/pexels-photo-30767572.jpeg',
+    address: '753 Willow Ave, Springfield',
+  ),
+  Employee(
+    name: 'Ivy Turner',
+    position: 'Business Analyst',
+    salary: 77000.0,
+    department: 'Business',
+    image:
+        'https://images.pexels.com/photos/15248441/pexels-photo-15248441.jpeg',
+    address: '852 Aspen Rd, Springfield',
+  ),
+  Employee(
+    name: 'Grace Lee',
+    position: 'Data Scientist',
+    salary: 98000.0,
+    department: 'Data',
+    phoneNumber: '555-9753',
+    address: '159 Spruce St, Springfield',
+  ),
+  Employee(
+    name: 'Jack Wilson',
+    position: 'Support Engineer',
+    salary: 69000.0,
+    department: 'Support',
+    email: 'jack.wilson@example.com',
+    phoneNumber: '555-4682',
+    image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg',
+    address: '951 Poplar St, Springfield',
+  ),
+];
